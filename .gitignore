@@ -1,0 +1,22 @@
+# Claude
+.claude/
+
+# Build intermediates
+build/**/*.obj
+build/**/*.res
+build/**/*.pdb
+build/**/*.ilk
+build/**/*.exp
+build/**/*.lib
+build/**/*.dll
+build/**/Debug/
+build/**/Release/
+
+# IDE / editor
+.vs/
+*.user
+*.suo
+
+# OS files
+Thumbs.db
+Desktop.ini
